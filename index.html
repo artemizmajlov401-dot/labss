@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжный мир — магазин книг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="/">Книжный мир</a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">О магазине</a></li>
+                    <li><a href="#books">Книги</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <section id="about" class="section about-section">
+            <h1>Добро пожаловать в книжный мир!</h1>
+            <p>
+                У нас можно найти книги разных жанров: от исторических романов
+                до современной художественной литературы. Выбирайте интересную
+                книгу и открывайте для себя новые истории.
+            </p>
+        </section>
+
+        <section id="books" class="section books-section">
+            <h2>Популярные книги</h2>
+
+            <div class="book-content">
+                <img src="assets/book-cover.webp"
+                     alt="Обложка книги «Екатерина Арагонская. Истинная королева»">
+
+                <div class="book-description">
+                    <h3>Екатерина Арагонская. Истинная королева</h3>
+                    <p>
+                        Исторический роман Элисон Уэйр о жизни Екатерины
+                        Арагонской и английском королевском дворе.
+                    </p>
+                    <p class="price">799 ₽</p>
+                </div>
+            </div>
+
+            <h3>Что можно найти в нашем магазине</h3>
+            <ul class="book-types">
+                <li>Исторические романы</li>
+                <li>Приключенческая литература</li>
+                <li>Современная проза</li>
+                <li>Научно-популярные книги</li>
+            </ul>
+        </section>
+
+        <section id="contacts" class="section contacts-section">
+            <h2>Контакты</h2>
+            <p>Оставьте сообщение, и мы свяжемся с вами.</p>
+
+            <form class="contact-form" action="/submit" method="post">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Введите имя"
+                        minlength="2"
+                        maxlength="40"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@mail.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="+7 (900) 000-00-00"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Тема обращения</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">-- Выберите --</option>
+                        <option value="order">Вопрос по заказу</option>
+                        <option value="book">Вопрос о книге</option>
+                        <option value="delivery">Доставка и оплата</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Как с вами связаться?</legend>
+                    <label class="choice">
+                        <input type="radio" name="contact-method" value="email" checked>
+                        По электронной почте
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="contact-method" value="phone">
+                        По телефону
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Напишите ваше сообщение"
+                        minlength="10"
+                        maxlength="500"
+                        required
+                    ></textarea>
+                </div>
+
+                <label class="choice agreement">
+                    <input type="checkbox" name="agreement" value="yes" required>
+                    Согласен на обработку данных
+                </label>
+
+                <div class="form-buttons">
+                    <button type="submit">Отправить</button>
+                    <button type="reset" class="reset-button">Очистить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#about">О магазине</a></li>
+                    <li><a href="#books">Книги</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contacts">
+                <a href="mailto:info@bookworld.example">info@bookworld.example</a>
+                <a href="tel:+78005553535">8 800 555-35-35</a>
+            </div>
+
+            <a class="social-link" href="https://vk.com/" target="_blank" rel="noopener">
+                <img src="assets/vk-icon.svg" alt="Мы во ВКонтакте">
+            </a>
+
+            <p class="copyright">&copy; 2026 Книжный мир. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
